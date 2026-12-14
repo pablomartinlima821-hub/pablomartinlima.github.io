@@ -1,151 +1,367 @@
+
 <!DOCTYPE html>
 <html lang="es">
+
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
   <meta name="description" content="Portfolio de Pablo Martin Lima, Desarrollador de Software Jr.">
+
   <title>Pablo Martin Lima | Desarrollador de Software Jr.</title>
+
   <link rel="stylesheet" href="style.css">
 </head>
+
 <body>
+
+  <!-- NAVEGACIÓN -->
   <header class="site-header">
     <nav class="nav container" aria-label="Navegación principal">
+
       <a class="brand" href="#inicio">PML<span>.</span></a>
-      <button class="menu-toggle" id="menuToggle" aria-label="Abrir menú" aria-expanded="false">☰</button>
+
+      <button
+        class="menu-toggle"
+        id="menuToggle"
+        aria-label="Abrir menú"
+        aria-expanded="false">
+        ☰
+      </button>
+
       <div class="nav-links" id="navLinks">
         <a href="#sobre-mi">Sobre mí</a>
         <a href="#habilidades">Habilidades</a>
         <a href="#proyectos">Proyectos</a>
         <a href="#contacto" class="nav-cta">Contacto</a>
       </div>
+
     </nav>
   </header>
 
+
   <main>
+
+    <!-- PRESENTACIÓN -->
     <section class="hero container" id="inicio">
+
       <div class="hero-copy">
-        <div class="availability"><span class="status-dot"></span> Portfolio personal</div>
+
+        <div class="availability">
+          <span class="status-dot"></span>
+          Portfolio personal
+        </div>
+
         <p class="eyebrow">HOLA, SOY</p>
-        <h1>Pablo Martin<br><span>Lima.</span></h1>
+
+        <h1>
+          Pablo Martin<br>
+          <span>Lima.</span>
+        </h1>
+
         <h2>Desarrollador de Software Jr.</h2>
-        <p class="intro">Soy estudiante de programación y estoy desarrollando mis habilidades en tecnologías web y herramientas de desarrollo. Me interesa aprender, crear soluciones y seguir creciendo en el mundo del software.</p>
+
+        <p class="intro">
+          Soy estudiante de programación y estoy desarrollando
+          mis habilidades en tecnologías web y herramientas de
+          desarrollo. Me interesa aprender, crear soluciones y
+          seguir creciendo en el mundo del software.
+        </p>
+
         <div class="hero-actions">
-          <a class="button button-primary" href="#proyectos">Ver mis proyectos <span>↗</span></a>
-          <a class="button button-secondary" href="#contacto">Contactarme</a>
+
+          <a class="button button-primary" href="#proyectos">
+            Ver mis proyectos <span>↗</span>
+          </a>
+
+          <a class="button button-secondary" href="#contacto">
+            Contactarme
+          </a>
+
         </div>
-        <div class="social-hint">Argentina <span>·</span> En constante aprendizaje</div>
+
+        <div class="social-hint">
+          Argentina <span>·</span> En constante aprendizaje
+        </div>
+
       </div>
+
+
       <div class="hero-card-wrap">
+
         <div class="hero-card">
-          <div class="card-top"><span>MI PERFIL</span><span class="card-dots">● ● ●</span></div>
+
+          <div class="card-top">
+            <span>MI PERFIL</span>
+            <span class="card-dots">● ● ●</span>
+          </div>
+
           <div class="avatar">PL</div>
+
           <h3>Pablo Martin Lima</h3>
+
           <p>Desarrollador de Software Jr.</p>
+
           <div class="card-line"></div>
-          <div class="mini-info"><span>Enfoque</span><strong>Desarrollo de software</strong></div>
-          <div class="mini-info"><span>Ubicación</span><strong>Argentina</strong></div>
-          <div class="mini-info"><span>Estado</span><strong class="learning">Aprendiendo y creando</strong></div>
-          <div class="code-decoration">&lt;code /&gt;</div>
+
+          <div class="mini-info">
+            <span>Enfoque</span>
+            <strong>Desarrollo de software</strong>
+          </div>
+
+          <div class="mini-info">
+            <span>Ubicación</span>
+            <strong>Argentina</strong>
+          </div>
+
+          <div class="mini-info">
+            <span>Estado</span>
+            <strong class="learning">Aprendiendo y creando</strong>
+          </div>
+
+          <div class="code-decoration">
+            &lt;code /&gt;
+          </div>
+
         </div>
-        <div class="floating-chip chip-one">{"{ }"} Python</div>
-        <div class="floating-chip chip-two">Git · GitHub</div>
+
+        <div class="floating-chip chip-one">
+          {"{ }"} Python
+        </div>
+
+        <div class="floating-chip chip-two">
+          Git · GitHub
+        </div>
+
       </div>
+
     </section>
 
+
+    <!-- SOBRE MÍ -->
     <section class="section container" id="sobre-mi">
+
       <div class="section-heading">
+
         <p class="eyebrow">CONOCEME</p>
+
         <h2>Sobre mí<span>.</span></h2>
+
       </div>
+
       <div class="about-panel">
-        <p>Mi nombre es <strong>Pablo Martin Lima</strong>. Me estoy formando en programación y construyendo experiencia mediante prácticas y proyectos. Me interesa el desarrollo de software, el aprendizaje continuo y el trabajo con distintas tecnologías.</p>
-        <p>Este portfolio reúne mis habilidades y los proyectos que voy realizando. Lo iré actualizando a medida que avance en mi formación.</p>
+
+        <p>
+          Mi nombre es <strong>Pablo Martin Lima</strong>.
+          Me estoy formando en programación y construyendo
+          experiencia mediante prácticas y proyectos.
+          Me interesa el desarrollo de software, el aprendizaje
+          continuo y el trabajo con distintas tecnologías.
+        </p>
+
+        <p>
+          Este portfolio reúne mis habilidades y los proyectos
+          que voy realizando. Lo iré actualizando a medida que
+          avance en mi formación.
+        </p>
+
       </div>
+
     </section>
 
+
+    <!-- HABILIDADES -->
     <section class="section container" id="habilidades">
+
       <div class="section-heading">
+
         <p class="eyebrow">LO QUE ESTOY APRENDIENDO</p>
+
         <h2>Habilidades técnicas<span>.</span></h2>
+
       </div>
+
       <div class="skills-grid">
-        <article class="skill-card"><div class="skill-icon">Py</div><h3>Python</h3><p>Programación y lógica.</p></article>
-        <article class="skill-card"><div class="skill-icon">JS</div><h3>JavaScript</h3><p>Fundamentos de desarrollo web.</p></article>
-        <article class="skill-card"><div class="skill-icon">5</div><h3>HTML</h3><p>Estructura de páginas web.</p></article>
-        <article class="skill-card"><div class="skill-icon">#</div><h3>CSS</h3><p>Estilos y diseño web.</p></article>
-        <article class="skill-card"><div class="skill-icon">Dj</div><h3>Django</h3><p>Desarrollo de aplicaciones web.</p></article>
-        <article class="skill-card"><div class="skill-icon">Git</div><h3>Git</h3><p>Control de versiones.</p></article>
+
+        <article class="skill-card">
+          <div class="skill-icon">Py</div>
+          <h3>Python</h3>
+          <p>Programación y lógica.</p>
+        </article>
+
+        <article class="skill-card">
+          <div class="skill-icon">JS</div>
+          <h3>JavaScript</h3>
+          <p>Fundamentos de desarrollo web.</p>
+        </article>
+
+        <article class="skill-card">
+          <div class="skill-icon">5</div>
+          <h3>HTML</h3>
+          <p>Estructura de páginas web.</p>
+        </article>
+
+        <article class="skill-card">
+          <div class="skill-icon">#</div>
+          <h3>CSS</h3>
+          <p>Estilos y diseño web.</p>
+        </article>
+
+        <article class="skill-card">
+          <div class="skill-icon">Dj</div>
+          <h3>Django</h3>
+          <p>Desarrollo de aplicaciones web.</p>
+        </article>
+
+        <article class="skill-card">
+          <div class="skill-icon">Git</div>
+          <h3>Git</h3>
+          <p>Control de versiones.</p>
+        </article>
+
       </div>
-      <p class="small-note">Las tecnologías se presentan como herramientas en formación. Actualizá esta sección según tu experiencia real.</p>
+
+      <p class="small-note">
+        Tecnologías y herramientas que estoy aprendiendo
+        y utilizando en mis proyectos.
+      </p>
+
     </section>
 
+
+    <!-- PROYECTOS -->
     <section class="section container" id="proyectos">
+
       <div class="section-heading">
+
         <p class="eyebrow">MI TRABAJO</p>
+
         <h2>Proyectos<span>.</span></h2>
+
       </div>
-      <div class="project-placeholder">
-        <div class="project-symbol">⌘</div>
-        <div>
-          
-<div class="skills-grid">
 
-  <article class="skill-card">
-    <div class="skill-icon">01</div>
 
-    <p class="project-label">PROYECTO WEB</p>
+      <div class="skills-grid">
 
-    <h3>Monitoreo Territorial de Goya</h3>
+        <!-- PROYECTO 1 -->
+        <article class="skill-card">
 
-    <p>
-      Aplicación web para monitorear las mediciones
-      del río Paraná en Goya y gestionar relevamientos
-      territoriales de barrios y personas afectadas.
-    </p>
+          <div class="skill-icon">01</div>
 
-    <p>
-      JavaScript · Node.js · Express · Django ·
-      Python · MongoDB
-    </p>
+          <p class="project-label">
+            PROYECTO WEB
+          </p>
 
-    <a
-      href="https://github.com/pablomartinlima821-hub/TPI"
-      target="_blank"
-      rel="noreferrer">
-      Ver proyecto en GitHub →
-    </a>
-  </article>
+          <h3>Monitoreo Territorial de Goya</h3>
 
-</div>
+          <p>
+            Aplicación web orientada al monitoreo de las
+            mediciones del río Paraná en Goya y la gestión
+            de relevamientos territoriales de barrios,
+            personas afectadas y necesidades.
+          </p>
+
+          <p>
+            JavaScript · Node.js · Express · Python · Django · MongoDB
+          </p>
+
+          <a
+            href="https://github.com/pablomartinlima821-hub/TPI"
+            target="_blank"
+            rel="noopener noreferrer">
+
+            Ver proyecto en GitHub →
+
+          </a>
+
+        </article>
+
+      </div>
 
     </section>
 
+
+    <!-- CONTACTO -->
     <section class="section container contact-section" id="contacto">
+
       <div class="section-heading">
+
         <p class="eyebrow">HABLEMOS</p>
+
         <h2>Contacto<span>.</span></h2>
+
       </div>
+
       <div class="contact-panel">
+
         <div>
+
           <h3>¿Querés conocer más sobre mi trabajo?</h3>
-          <p>Podés agregar acá tus enlaces profesionales para que puedan encontrarte.</p>
+
+          <p>
+            Podés encontrar mis proyectos y conocer
+            más sobre mi perfil profesional.
+          </p>
+
         </div>
+
+
         <div class="contact-links">
-          <a href="https://github.com/" target="_blank" rel="noreferrer">GitHub <span>↗</span></a>
-          <a href="https://www.linkedin.com/" target="_blank" rel="noreferrer">LinkedIn <span>↗</span></a>
-          <!-- Reemplazá el enlace anterior por tu perfil y agregá tu correo cuando quieras. -->
+
+          <a
+            href="https://github.com/pablomartinlima821-hub"
+            target="_blank"
+            rel="noopener noreferrer">
+
+            GitHub <span>↗</span>
+
+          </a>
+
+          <a
+            href="https://www.linkedin.com/"
+            target="_blank"
+            rel="noopener noreferrer">
+
+            LinkedIn <span>↗</span>
+
+          </a>
+
         </div>
+
       </div>
+
     </section>
+
   </main>
 
+
+  <!-- PIE DE PÁGINA -->
   <footer class="footer">
+
     <div class="container footer-inner">
-      <a class="brand" href="#inicio">PML<span>.</span></a>
-      <p>© <span id="year"></span> Pablo Martin Lima · Hecho con dedicación.</p>
-      <a href="#inicio" class="back-top">Volver arriba ↑</a>
+
+      <a class="brand" href="#inicio">
+        PML<span>.</span>
+      </a>
+
+      <p>
+        © <span id="year"></span>
+        Pablo Martin Lima · Hecho con dedicación.
+      </p>
+
+      <a href="#inicio" class="back-top">
+        Volver arriba ↑
+      </a>
+
     </div>
+
   </footer>
+
+
+  <!-- JAVASCRIPT -->
   <script src="script.js"></script>
+
 </body>
+
 </html>
+
